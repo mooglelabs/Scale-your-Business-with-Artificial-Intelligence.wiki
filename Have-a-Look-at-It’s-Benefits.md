@@ -2,4 +2,3 @@ Artificial intelligence (AI) is the cluster of advanced technology which has the
 
 [https://medium.com/@mooglelabs/scale-your-business-with-artificial-intelligence-ai-have-a-look-at-its-benefits-5d506640fce](https://medium.com/@mooglelabs/scale-your-business-with-artificial-intelligence-ai-have-a-look-at-its-benefits-5d506640fce)
 
-#artificialintelligenceplatformcompanies
